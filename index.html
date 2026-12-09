@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tipos de café: espresso, cappuccino e café coado</title>
+  <meta name="description" content="Conheça os tipos de café: veja como são feitos o espresso, o cappuccino e o café coado, compare intensidade e leite e aprenda dicas de preparo.">
+  <link rel="canonical" href="https://designsvls.github.io/tipos-de-cafe4/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="site.js" defer></script>
+</head>
+
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-interno">
+      <p class="marca"><a href="index.html">Tipos de Café</a></p>
+      <nav aria-label="Principal">
+        <ul id="menu-principal">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="index.html#comparativo">Comparativo</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="sobre.html">Sobre o guia</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="topo-acoes">
+        <button type="button" class="menu-botao" aria-expanded="false" aria-controls="menu-principal" hidden>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="t-hero">
+      <img src="imagens/hero-inicio.webp" alt="" width="1600" height="700" fetchpriority="high">
+      <div class="hero-texto">
+        <h1 id="t-hero">Tipos de Café</h1>
+        <p>Site feito por mim, Gabriel, para a disciplina de Linguagem de Script para Web. Aqui eu explico como cada café é feito e te ajudo a escolher o seu.</p>
+        <div class="botoes">
+          <a class="botao" href="sobre.html#escolher">Como escolher o seu café</a>
+          <a class="botao botao-secundario" href="catalogo.html">Catálogo de cafés</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="miolo">
+      <section id="cafes" aria-labelledby="t-cafes">
+        <h2 id="t-cafes">Cafés em destaque</h2>
+        <p class="intro">Os três cafés mais comuns e mais dois que vale conhecer. Em dúvida sobre qual pedir?</p>
+        <div class="filtros-botoes" role="group" aria-label="Filtrar cafés em destaque">
+          <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="filtro" data-filtro="com-leite" aria-pressed="false">Com leite</button>
+          <button type="button" class="filtro" data-filtro="sem-leite" aria-pressed="false">Sem leite</button>
+        </div>
+        <p id="filtro-status" class="intro" role="status" aria-live="polite"></p>
+        <div class="grade-3">
+          <article class="cartao-cafe" data-leite="nao">
+            <figure>
+              <img src="imagens/cafe-espresso.webp" alt="Xícara escura de café espresso com creme sobre um pires, em uma mesa de madeira de cafeteria" width="320" height="199" fetchpriority="high">
+              <figcaption>Foto: espresso servido em xícara pequena</figcaption>
+            </figure>
+            <div class="cartao-corpo">
+              <h3>Espresso</h3>
+              <p>Preparado sob alta pressão em cerca de <strong>30 segundos</strong>, o café espresso tem sabor <em>intenso</em> e uma camada de creme por cima. É a base de quase todas as bebidas de cafeteria.</p>
+              <p class="data">Atualizado em <time datetime="2026-11-25">25 de novembro de 2026</time>.</p>
+            </div>
+          </article>
+          <article class="cartao-cafe" data-leite="sim">
+            <figure>
+              <img src="imagens/cappuccino.webp" alt="Xícara de cappuccino com desenho de coração na espuma, sobre pires e mesa de madeira" width="320" height="199" loading="lazy">
+              <figcaption>Foto: cappuccino com espuma de leite</figcaption>
+            </figure>
+            <div class="cartao-corpo">
+              <h3>Cappuccino</h3>
+              <p>Mistura de partes iguais de espresso, leite vaporizado e espuma. É <strong>mais suave</strong> e cremoso que o espresso e costuma ser servido no café da manhã.</p>
+              <p class="data">Atualizado em <time datetime="2026-11-25">25 de novembro de 2026</time>.</p>
+            </div>
+          </article>
+          <article class="cartao-cafe" data-leite="nao">
+            <figure>
+              <img src="imagens/cafe-coado.webp" alt="Xícara de café coado ao lado de um coador de vidro com filtro de papel pingando café" width="320" height="199" loading="lazy">
+              <figcaption>Foto: café coado no filtro</figcaption>
+            </figure>
+            <div class="cartao-corpo">
+              <h3>Café coado</h3>
+              <p>O clássico das casas mineiras: água quente passa pelo pó em um filtro de papel ou de pano. O café coado resulta em uma bebida <em>leve</em>, perfeita para acompanhar um pão de queijo.</p>
+              <p class="data">Atualizado em <time datetime="2026-11-25">25 de novembro de 2026</time>.</p>
+            </div>
+          </article>
+          <article class="cartao-cafe" data-leite="sim">
+            <figure>
+              <img src="imagens/cafe-latte.webp" alt="Xícara de vidro com café com leite e espuma, ao lado de uma jarra de leite" width="320" height="199" loading="lazy">
+              <figcaption>Foto: café com leite servido em xícara grande</figcaption>
+            </figure>
+            <div class="cartao-corpo">
+              <h3>Café com leite (latte)</h3>
+              <p>Espresso com <strong>bastante leite</strong> vaporizado e pouca espuma. É a opção <em>mais suave</em> entre as bebidas de cafeteria.</p>
+              <p class="data">Atualizado em <time datetime="2026-12-03">3 de dezembro de 2026</time>.</p>
+            </div>
+          </article>
+          <article class="cartao-cafe" data-leite="nao">
+            <figure>
+              <img src="imagens/cold-brew.webp" alt="Copo alto com café frio e gelo, ao lado de um pote de vidro com grãos" width="320" height="199" loading="lazy">
+              <figcaption>Foto: cold brew servido com gelo</figcaption>
+            </figure>
+            <div class="cartao-corpo">
+              <h3>Café frio (cold brew)</h3>
+              <p>Preparado por infusão em água fria durante cerca de <strong>12 horas</strong> e servido gelado. O resultado é uma bebida <em>suave</em> e pouco amarga.</p>
+              <p class="data">Atualizado em <time datetime="2026-12-03">3 de dezembro de 2026</time>.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="comparativo" aria-labelledby="t-comparativo">
+        <h2 id="t-comparativo">Comparativo entre os cafés</h2>
+        <div class="tabela-caixa">
+          <table>
+            <caption>Características dos principais tipos de café</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tipo</th>
+                <th scope="col">Preparo</th>
+                <th scope="col">Leite</th>
+                <th scope="col">Intensidade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Espresso</th><td>Máquina, alta pressão</td><td>Não</td><td>Alta</td></tr>
+              <tr><th scope="row">Cappuccino</th><td>Espresso com leite e espuma</td><td>Sim</td><td>Média</td></tr>
+              <tr><th scope="row">Café coado</th><td>Filtro de papel ou pano</td><td>Não</td><td>Baixa</td></tr>
+              <tr><th scope="row">Café com leite (latte)</th><td>Espresso com bastante leite</td><td>Sim</td><td>Baixa</td></tr>
+              <tr><th scope="row">Café frio (cold brew)</th><td>Infusão em água fria por 12 horas</td><td>Não</td><td>Média</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside id="dicas" class="dicas" aria-labelledby="t-dicas">
+        <figure>
+          <img src="imagens/lateral-graos.webp" alt="Grãos de café torrados saindo de um saco de juta, com uma colher de madeira e pó de café ao fundo" width="800" height="600" loading="lazy">
+        </figure>
+        <div class="dicas-texto">
+          <h2 id="t-dicas">Dicas para preparar café</h2>
+          <ul>
+            <li>Use <strong>água filtrada</strong>: ela é 98% do café.</li>
+            <li>Moa os grãos <em>na hora</em> para preservar o aroma.</li>
+            <li>Não ferva a água: ela deve ficar entre 90 °C e 95 °C.</li>
+            <li>Guarde o pó em pote fechado, longe da luz e do calor.</li>
+          </ul>
+          <p>Mais dúvidas? Leia as <a href="sobre.html#faq">perguntas frequentes sobre café</a>.</p>
+        </div>
+      </aside>
+
+      <section id="fale-conosco" class="contato-bloco" aria-labelledby="t-form">
+        <div class="contato-form">
+          <h2 id="t-form">Fale conosco</h2>
+          <p>Quer sugerir um tipo de café para o guia? Deixe sua mensagem.</p>
+          <form method="post" id="form-contato" novalidate>
+            <fieldset>
+              <legend>Seus dados</legend>
+
+              <label for="nome">Nome</label>
+              <input id="nome" name="nome" type="text" autocomplete="name" required minlength="3" pattern="[A-Za-zÀ-ÿ' \-]{3,}" aria-describedby="erro-nome">
+              <p class="erro-campo" id="erro-nome" hidden></p>
+
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="erro-email">
+              <p class="erro-campo" id="erro-email" hidden></p>
+
+              <label for="favorito">Café favorito</label>
+              <select id="favorito" name="favorito">
+                <option value="espresso">Espresso</option>
+                <option value="cappuccino">Cappuccino</option>
+                <option value="coado">Café coado</option>
+                <option value="latte">Café com leite</option>
+                <option value="cold-brew">Café frio</option>
+              </select>
+
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4" required minlength="10" maxlength="500" aria-describedby="erro-mensagem"></textarea>
+              <p class="erro-campo" id="erro-mensagem" hidden></p>
+            </fieldset>
+            <button type="submit">Enviar</button>
+          <p id="form-status" class="status-form" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+        <figure class="contato-img">
+          <img src="imagens/lateral-xicara.webp" alt="Xícara branca com café e desenho na espuma, ao lado de um saco de grãos de café" width="800" height="600" loading="lazy">
+        </figure>
+      </section>
+    </div>
+
+  </main>
+
+  <footer id="contato">
+    <address>Contato: <a href="https://mail.google.com/mail/?view=cm&amp;to=gabriel.veloso@estudante.iftm.edu.br&amp;su=Contato%20pelo%20site%20Tipos%20de%20Caf%C3%A9" target="_blank" rel="noopener">gabriel.veloso@estudante.iftm.edu.br</a></address>
+    <p><small>&copy; 2026 · Projeto (IFTM)</small></p>
+  </footer>
+</body>
+
+</html>

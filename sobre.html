@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Como escolher seu café e perguntas frequentes</title>
+  <meta name="description" content="Saiba como escolher entre espresso, cappuccino e café coado, tire dúvidas comuns sobre café e conheça o projeto Tipos de Café, feito no IFTM.">
+  <link rel="canonical" href="https://designsvls.github.io/tipos-de-cafe4/sobre.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "pt-BR",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qual a diferença entre espresso e café coado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O espresso é feito com água sob alta pressão em cerca de 30 segundos e resulta em uma bebida intensa, com creme. O café coado é feito com água quente que passa pelo pó em um filtro de papel ou de pano, e resulta em uma bebida mais leve."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Cappuccino e café com leite são a mesma coisa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. O cappuccino leva partes iguais de espresso, leite vaporizado e espuma. O café com leite (latte) leva bastante leite e pouca espuma, por isso é mais suave."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O espresso tem mais cafeína que o café coado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Por mililitro, o espresso é mais concentrado. Como a dose é pequena, uma xícara grande de café coado costuma ter mais cafeína no total."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que é café frio (cold brew)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "É um café preparado por infusão em água fria durante cerca de 12 horas e servido gelado. O resultado costuma ser uma bebida mais suave."
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="site.js" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-interno">
+      <p class="marca"><a href="index.html">Tipos de Café</a></p>
+      <nav aria-label="Principal">
+        <ul id="menu-principal">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="index.html#comparativo">Comparativo</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="sobre.html" aria-current="page">Sobre o guia</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="topo-acoes">
+        <button type="button" class="menu-botao" aria-expanded="false" aria-controls="menu-principal" hidden>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+  <div class="banner">
+    <img src="imagens/banner-paginas.webp" alt="" width="1600" height="320">
+    <div class="banner-texto">
+      <h1>Como escolher seu café e tirar dúvidas</h1>
+      <p>Um ponto de partida para acertar no pedido e resolver as dúvidas mais comuns.</p>
+    </div>
+  </div>
+
+    <div class="miolo">
+      <section id="escolher" aria-labelledby="t-escolher">
+        <h2 id="t-escolher">Como escolher o seu café</h2>
+        <p>Cada tipo de café combina com um gosto e um momento. Use esta lista como ponto de partida e depois confira o
+          <a href="index.html#comparativo">comparativo entre os tipos de café</a>.</p>
+        <ul>
+          <li><strong>Gosta de sabor forte e rápido?</strong> Peça um <a href="index.html#cafes">café espresso</a>.</li>
+          <li><strong>Prefere algo cremoso, com leite?</strong> Escolha um cappuccino ou um café com leite.</li>
+          <li><strong>Quer uma bebida leve para o dia a dia?</strong> Fique com o café coado.</li>
+          <li><strong>Quer algo gelado?</strong> Experimente o café frio (cold brew).</li>
+        </ul>
+      </section>
+
+      <section id="quiz" aria-labelledby="t-quiz" hidden>
+        <h2 id="t-quiz">Qual café combina com você?</h2>
+        <p>Responda três perguntas rápidas e veja qual café combina com o seu gosto.</p>
+        <form id="form-quiz" novalidate>
+          <fieldset>
+            <legend>1. Como você gosta do sabor?</legend>
+            <label><input type="radio" name="p1" value="espresso" required> Forte e concentrado</label>
+            <label><input type="radio" name="p1" value="cappuccino"> Cremoso e adocicado</label>
+            <label><input type="radio" name="p1" value="coado"> Leve, para tomar o dia todo</label>
+            <label><input type="radio" name="p1" value="coldbrew"> Suave e refrescante</label>
+          </fieldset>
+          <fieldset>
+            <legend>2. Quando você mais toma café?</legend>
+            <label><input type="radio" name="p2" value="espresso" required> Logo cedo, de pé e com pressa</label>
+            <label><input type="radio" name="p2" value="cappuccino"> No café da manhã, sem pressa</label>
+            <label><input type="radio" name="p2" value="coado"> De tarde, com pão de queijo</label>
+            <label><input type="radio" name="p2" value="coldbrew"> Nos dias de calor</label>
+          </fieldset>
+          <fieldset>
+            <legend>3. Como você prefere a temperatura?</legend>
+            <label><input type="radio" name="p3" value="espresso" required> Bem quente e em pouca quantidade</label>
+            <label><input type="radio" name="p3" value="cappuccino"> Quente, com leite</label>
+            <label><input type="radio" name="p3" value="coado"> Quente, em xícara grande</label>
+            <label><input type="radio" name="p3" value="coldbrew"> Gelado</label>
+          </fieldset>
+          <button type="submit">Ver o meu café</button>
+        </form>
+        <div id="quiz-resultado" class="quiz-resultado" role="status" aria-live="polite" tabindex="-1" hidden></div>
+      </section>
+
+      <section id="faq" aria-labelledby="t-faq">
+        <h2 id="t-faq">Perguntas frequentes sobre café</h2>
+
+        <details>
+          <summary>Qual a diferença entre espresso e café coado?</summary>
+          <p>O espresso é feito com água sob alta pressão em cerca de 30 segundos e resulta em uma bebida intensa, com
+            creme. O café coado é feito com água quente que passa pelo pó em um filtro de papel ou de pano, e resulta em
+            uma bebida mais leve.</p>
+        </details>
+
+        <details>
+          <summary>Cappuccino e café com leite são a mesma coisa?</summary>
+          <p>Não. O cappuccino leva partes iguais de espresso, leite vaporizado e espuma. O café com leite (latte) leva
+            bastante leite e pouca espuma, por isso é mais suave.</p>
+        </details>
+
+        <details>
+          <summary>O espresso tem mais cafeína que o café coado?</summary>
+          <p>Por mililitro, o espresso é mais concentrado. Como a dose é pequena, uma xícara grande de café coado
+            costuma ter mais cafeína no total.</p>
+        </details>
+
+        <details>
+          <summary>O que é café frio (cold brew)?</summary>
+          <p>É um café preparado por infusão em água fria durante cerca de 12 horas e servido gelado. O resultado
+            costuma ser uma bebida mais suave.</p>
+        </details>
+      </section>
+
+      <section id="projeto" aria-labelledby="t-projeto">
+        <h2 id="t-projeto">Sobre o projeto</h2>
+        <p>Este site é um projeto individual da disciplina <strong>Linguagem de Script para Web</strong>, do curso de
+          Análise e Desenvolvimento de Sistemas do IFTM, Campus Uberaba Parque Tecnológico. Ele foi feito com HTML
+          semântico e CSS, otimizado para buscadores e, na terceira etapa, ganhou um <a href="catalogo.html">catálogo de
+          cafés</a> carregado de um arquivo JSON com JavaScript.</p>
+        <p>Volte para a <a href="index.html">página inicial com os tipos de café</a> ou <a
+            href="index.html#fale-conosco">fale conosco</a> para sugerir um novo café.</p>
+        <p>Atualizado em <time datetime="2026-11-25">25 de novembro de 2026</time>.</p>
+      </section>
+
+      <aside class="leia-tambem" aria-label="Leia também">
+        <h2>Leia também</h2>
+        <ul>
+          <li><a href="catalogo.html">Catálogo de cafés com busca e filtros</a></li>
+          <li><a href="index.html#cafes">Espresso, cappuccino e café coado em destaque</a></li>
+          <li><a href="index.html#comparativo">Tabela comparativa dos tipos de café</a></li>
+          <li><a href="index.html#dicas">Dicas para preparar café em casa</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="contato">
+    <address>Contato: <a href="https://mail.google.com/mail/?view=cm&amp;to=gabriel.veloso@estudante.iftm.edu.br&amp;su=Contato%20pelo%20site%20Tipos%20de%20Caf%C3%A9" target="_blank" rel="noopener">gabriel.veloso@estudante.iftm.edu.br</a></address>
+    <p><small>&copy; 2026 · Projeto (IFTM)</small></p>
+  </footer>
+</body>
+
+</html>

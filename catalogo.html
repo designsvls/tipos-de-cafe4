@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de cafés: busque por tipo, preço e intensidade</title>
+  <meta name="description" content="Catálogo com 14 tipos de café: busque pelo nome, filtre por categoria, ordene por preço ou intensidade e salve seus cafés favoritos.">
+  <link rel="canonical" href="https://designsvls.github.io/tipos-de-cafe4/catalogo.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="catalogo.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-interno">
+      <p class="marca"><a href="index.html">Tipos de Café</a></p>
+      <nav aria-label="Principal">
+        <ul id="menu-principal">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="index.html#comparativo">Comparativo</a></li>
+          <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+          <li><a href="sobre.html">Sobre o guia</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="topo-acoes">
+        <button type="button" class="menu-botao" aria-expanded="false" aria-controls="menu-principal" hidden>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+  <div class="banner">
+    <img src="imagens/banner-paginas.webp" alt="" width="1600" height="320">
+    <div class="banner-texto">
+      <h1>Catálogo de cafés</h1>
+      <p>Busque, filtre e ordene os cafés. Marque os seus favoritos: eles ficam salvos neste navegador.</p>
+    </div>
+  </div>
+
+    <div class="miolo">
+      <noscript>
+        <p class="erro">Para ver o catálogo, ative o JavaScript do navegador.</p>
+      </noscript>
+      <p id="erro" class="erro" role="alert" hidden></p>
+
+      <form id="filtros">
+        <fieldset>
+          <legend>Filtrar e ordenar</legend>
+
+          <label for="busca">Buscar por nome ou característica</label>
+          <input id="busca" name="busca" type="search" autocomplete="off">
+
+          <label for="categoria">Categoria</label>
+          <select id="categoria" name="categoria">
+            <option value="">Todas as categorias</option>
+          </select>
+
+          <label for="ordem">Ordenar por</label>
+          <select id="ordem" name="ordem">
+            <option value="nome">Nome (A a Z)</option>
+            <option value="preco-menor">Menor preço</option>
+            <option value="preco-maior">Maior preço</option>
+            <option value="intensidade">Mais intenso</option>
+          </select>
+
+          <label><input name="soFavoritos" type="checkbox"> Mostrar só os favoritos</label>
+        </fieldset>
+      </form>
+
+      <section aria-labelledby="t-resumo">
+        <h2 id="t-resumo">Resumo da seleção</h2>
+        <p id="contador" role="status" aria-live="polite">Carregando os cafés...</p>
+        <dl class="resumo">
+          <div>
+            <dt>Preço médio</dt>
+            <dd id="r-media">-</dd>
+          </div>
+          <div>
+            <dt>Mais caro</dt>
+            <dd id="r-mais-caro">-</dd>
+          </div>
+          <div>
+            <dt>Mais barato</dt>
+            <dd id="r-mais-barato">-</dd>
+          </div>
+          <div>
+            <dt>Intensidade média</dt>
+            <dd id="r-intensidade">-</dd>
+          </div>
+          <div>
+            <dt>Favoritos na lista</dt>
+            <dd id="r-favoritos">-</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="t-lista">
+        <h2 id="t-lista">Cafés</h2>
+        <p id="vazio" hidden>Nenhum café combina com a busca. Tente outro nome, outra categoria ou desmarque os favoritos.</p>
+        <ul id="lista" class="cartoes"></ul>
+      </section>
+
+      <template id="tpl-cafe">
+        <li class="cartao">
+          <h3 class="titulo"></h3>
+          <p class="categoria"></p>
+          <p class="porcao"></p>
+          <p class="preco"></p>
+          <p class="preparo"></p>
+          <p class="tags"></p>
+          <button type="button" class="fav" aria-pressed="false"></button>
+        </li>
+      </template>
+
+      <aside class="leia-tambem" aria-label="Leia também">
+        <h2>Leia também</h2>
+        <ul>
+          <li><a href="index.html#comparativo">Tabela comparativa dos tipos de café</a></li>
+          <li><a href="sobre.html#escolher">Como escolher o seu café</a></li>
+          <li><a href="sobre.html#faq">Perguntas frequentes sobre café</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="contato">
+    <address>Contato: <a href="https://mail.google.com/mail/?view=cm&amp;to=gabriel.veloso@estudante.iftm.edu.br&amp;su=Contato%20pelo%20site%20Tipos%20de%20Caf%C3%A9" target="_blank" rel="noopener">gabriel.veloso@estudante.iftm.edu.br</a></address>
+    <p><small>&copy; 2026 · Projeto (IFTM)</small></p>
+  </footer>
+</body>
+
+</html>

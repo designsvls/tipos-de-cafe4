@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://designsvls.github.io/tipos-de-cafe4/sitemap.xml
